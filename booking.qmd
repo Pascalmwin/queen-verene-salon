@@ -1,0 +1,11 @@
+---
+title: Book an Appointment
+---
+
+Choose a time that works for you. Online booking is quick and easy.
+
+- **Online:** (add your booking link or write *Call or WhatsApp to book*)
+- **Phone:** +233 20 419 0482
+- **WhatsApp:** [https://wa.me/233204190482](https://wa.me/233204190482)
+
+> For complex installs or color services, please book a consultation first.

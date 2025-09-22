@@ -1,0 +1,93 @@
+/*-- scss:defaults --*/
+$brand:     #d72638;   /* salon accent (pink/red) */
+$brand-dark:#a01e2a;
+$sea:       #0ea5e9;   /* sea blue */
+$sea-dark:  #0284c7;
+
+/*-- scss:rules --*/
+
+/* SEA-BLUE NAVBAR */
+.navbar {
+  background: linear-gradient(90deg, $sea, $sea-dark);
+  border-bottom: none;
+}
+.navbar .navbar-brand,
+.navbar .navbar-title,
+.navbar .nav-link { color: #fff !important; }
+.navbar .nav-link.active { border-bottom: 2px solid rgba(255,255,255,.95); }
+.navbar .nav-link:hover  { color: #e6f6ff !important; }
+.navbar-brand { display:flex; align-items:center; gap:.5rem; }
+.navbar-brand img { max-height: 56px; }
+@media (max-width: 992px) { .navbar-brand img { max-height: 44px; } }
+
+/* COLORFUL CORNER GLOWS */
+body::before, body::after {
+  content: "";
+  position: fixed;
+  pointer-events: none;
+  z-index: -1;
+  width: 45vw; height: 45vh;
+  filter: blur(60px);
+}
+body::before { left: -10vw; top: -10vh;
+  background: radial-gradient(45vw 45vh at center, rgba($sea,.28), transparent 60%);
+}
+body::after { right: -10vw; bottom: -10vh;
+  background: radial-gradient(45vw 45vh at center, rgba($brand,.25), transparent 60%);
+}
+
+/* HIDE QUARTO TITLE/META ONLY ON HOME PAGE */
+.homepage #title-block-header,
+.homepage .quarto-title,
+.homepage .quarto-title-meta { display: none !important; }
+
+/* PAGE-HEAD (TEXT + BUTTONS ABOVE HERO) */
+.page-head { margin: .5rem 0 1rem 0; }
+.page-head h1 { margin: 0 0 .25rem 0; font-weight: 800; }
+.page-head .lead { color: #4b5563; }
+
+/* FULL-BLEED HERO (EDGE TO EDGE) */
+.hero.hero-full {
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  border-radius: 0;
+}
+
+/* IMAGE-BASED HERO (no cropping) */
+.hero {
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+.hero-img {
+  display: block;
+  width: 100%;
+  height: auto;         /* keeps entire image visible */
+}
+/* subtle overlay for color unity */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,.08), rgba(0,0,0,.08));
+  pointer-events: none;
+}
+
+/* NICE SOFT “CARD/BAND” SECTIONS */
+.band {
+  background: linear-gradient(135deg, #fff, #fff6f7);
+  border: 1px solid rgba(0,0,0,.05);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,.06);
+  margin-top: 1rem;
+}
+
+/* PRIMARY BUTTON TINTED WITH BRAND */
+.btn-primary {
+  background-color: $brand;
+  border-color: $brand;
+}
+.btn-primary:hover {
+  background-color: $brand-dark;
+  border-color: $brand-dark;
+}

@@ -1,0 +1,62 @@
+---
+title: "Home"
+pagetitle: "Queen Verene Beauty Care and Salon — Ashongman, Accra"
+toc: false
+page-layout: full
+class: homepage
+image: images/og-cover.jpg
+---
+
+
+
+
+<div class="page-head">
+  <h1>Queen Verene Beauty Care and Salon</h1>
+  <p class="lead">Your trusted salon in Ashongman, Accra</p>
+  <p>
+    <a class="btn btn-primary btn-lg" href="booking.qmd">Book an Appointment</a>
+    <a class="btn btn-outline-secondary btn-lg" href="services.qmd">Explore Services</a>
+  </p>
+</div>
+
+<div class="hero hero-full">
+  <img src="images/hero.jpg" alt="Queen Verene banner" class="hero-img">
+</div>
+
+
+
+
+
+::: columns
+::: column
+### Why choose us
+- Licensed stylists with years of experience
+- Protective styling experts (braids, weaves, wig installs)
+- Clean, relaxing space with premium products
+:::
+::: column
+### Hours & Location
+- Mon–Sun: 8:00–22:00  
+- Ashongman, Accra, Ghana  
+- Phone: +233 20 419 0482
+:::
+:::
+
+</div>
+
+
+
+
+## Featured Services
+
+- **Classic Wash & Style** — Nourish, blowout, and sleek finish. *From Ghc145*
+- **Knotless Braids** — Lightweight, natural look; long-lasting. *From Ghc300*
+- **Wig Install** — Glue or glueless with flawless melt. *From Ghc320*
+
+
+## Kind words from clients
+> “They understood my hair and my vision. Best service I’ve had in Vancouver!”
+
+<div class="text-center" style="margin-top:1rem">
+  <a class="btn btn-primary btn-lg" href="https://calendly.com/your-salon/consultation">Book Now</a>
+</div>

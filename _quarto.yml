@@ -1,0 +1,60 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Queen Verene Beauty Care and Salon"
+  description: "Hair • Beauty • Confidence — Ashongman, Accra, Ghana"
+  image: images/og-cover.jpg
+  favicon: images/favicon.png
+
+  navbar:
+    logo: images/logo.jpeg
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Services
+        href: services.qmd
+      - text: Gallery
+        href: gallery.qmd
+      - text: Pricing
+        href: pricing.qmd
+      - text: About
+        href: about.qmd
+      - text: Book
+        href: booking.qmd
+      - text: Contact
+        href: contact.qmd
+    right:
+      - icon: instagram
+        href: https://www.instagram.com/queenverene_beauty
+      - icon: telephone
+        href: "tel:+233204190482"
+      - icon: whatsapp
+        href: "https://wa.me/233204190482"
+      - icon: envelope
+        href: "mailto:kokoiverairene@yahoo.com"
+
+
+  page-footer:
+    left: "© 2025 Queen Verene Beauty Care and Salon. All rights reserved."
+    right: "Site by Pascal 💙 Quarto"
+
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/custom.scss]
+      dark: [cosmo, styles/custom.scss]
+    toc: true
+    toc-location: left
+    smooth-scroll: true
+    link-external-newwindow: true
+    code-copy: true
+    anchor-sections: false
+
+metadata-files:
+  - _seo.yml

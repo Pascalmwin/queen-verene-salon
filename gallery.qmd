@@ -1,0 +1,13 @@
+---
+title: Gallery
+page-layout: full
+---
+
+Replace these with real photos (drop your images into the **images/** folder and keep the names or update links below).
+
+![](images/gallery-1.jpg)
+![](images/gallery-2.jpg)
+![](images/gallery-3.jpg)
+![](images/gallery-4.jpg)
+![](images/gallery-5.jpg)
+![](images/gallery-6.jpg)
